@@ -1,4 +1,5 @@
 Required Notice: Copyright (c) 2026 Batraz Tsakhilov. All rights not expressly granted are reserved.
+
 Required Notice: Commercial use requires prior written permission from Batraz Tsakhilov at domens001@mail.ru
 
 # PolyForm Strict License 1.0.0
